@@ -39,7 +39,7 @@ button { font: inherit; }
 
 .hero { position: relative; isolation: isolate; min-height: 700px; display: flex; align-items: center; overflow: hidden; color: #fff; background: var(--navy); }
 .hero-image,.hero-shade { position: absolute; z-index: 0; inset: 0; }
-.hero-image { background: url("assets/916072661_1438455231688296_5813531412174864203_n.webp") center 53%/cover no-repeat; transform: scale(1.015); }
+.hero-image { background: url("assets/seppi-solar-solutions-brand.jpeg") center 53%/cover no-repeat; transform: scale(1.015); }
 .hero-shade { background: linear-gradient(90deg,rgba(10,32,40,.93) 0%,rgba(13,39,47,.78) 44%,rgba(13,39,47,.23) 100%),linear-gradient(0deg,rgba(10,30,38,.46),transparent 58%); }
 .hero-content { position: relative; z-index: 1; padding-top: 100px; padding-bottom: 90px; }
 .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 20px; color: var(--sun); font-size: 11px; font-weight: 700; letter-spacing: .2em; }

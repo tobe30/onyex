@@ -2,11 +2,11 @@
 
 ## Company
 
-DX.SOLARWORLD.LTD (BLQST)
+Seppi Solar Solutions
 
-## Description
+## Page title
 
-DEALER AND SUPPLIER OF SOLAR EQUIPMENT
+Solar powered products
 
 ## Product range
 
@@ -19,14 +19,15 @@ DEALER AND SUPPLIER OF SOLAR EQUIPMENT
 
 ## Offer
 
-Order from DX.SOLARWORLD.LTD today and get a free gift.
+Order from Seppi Solar Solutions today and get a free gift.
 
-## Contact details currently in the website
+## Location
 
-- Location shown: Lagos
-- The previous Centech email was removed; no replacement contact email has been supplied.
+G32 Alaba Arago Junction, Alaba International, Ojo, Lagos
+
+No contact email has been supplied for this brand.
 
 ## Images
 
-- The provided DX.SOLARWORLD.LTD logo is used in the header, footer, and site metadata.
+- The supplied Seppi Solar Solutions image is used in the header, hero, and site metadata.
 - A solar inverter and battery installation photo is used in the About section.
