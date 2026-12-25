@@ -2,28 +2,32 @@
 
 ## Company
 
-Oceanic Solar Energy
+De OnyeteX Solar
 
-## Tagline and page title
+## Brand description
 
-- Tagline: Clean Energy, Brighter Tomorrow
-- Page title: Solar powered products
+- Business: Solar equipment importer and exporter
+- Tagline: Reliable Solar Solutions for a Brighter Tomorrow
+- Page title: De OnyeteX Solar | Reliable Solar Solutions
+- Description: Solar panels, solar lights, street lights, charge controllers, inverters, solar batteries, and more. Power your home, business, and office with solar energy.
 
-## Services from the supplied flyer
+## Products from the supplied flyer
 
-- Solar installation
-- Solar floor light
-- Solar street light
-- Solar pump
-- CCTV camera installation
+- Solar panels
+- Solar lights
+- Street lights
+- Charge controllers
+- Inverters
+- Solar batteries
+- Additional solar products
 
 ## Contact details from the supplied flyer
 
-- Address: New Stadium Road, Uyo, Akwa Ibom State
-- Phone: 08051796445
+- Address: Ojo Alaba International Market, Ojo, Lagos
+- Phone: 08132362212
 
 ## Website images
 
-- The cropped Oceanic Solar Energy logo is used in the header, footer, and page metadata.
-- The existing product, About, and contact images are retained.
-- The rooftop solar panel photo is used as the hero image.
+- The De OnyeteX Solar logo is cropped from the supplied banner and used in the header, footer, favicon, and social metadata.
+- Existing product, About, and contact photos remain unchanged.
+- The rooftop solar panel photo remains the hero image.
