@@ -2,32 +2,28 @@
 
 ## Company
 
-Seppi Solar Solutions
+Oceanic Solar Energy
 
-## Page title
+## Tagline and page title
 
-Solar powered products
+- Tagline: Clean Energy, Brighter Tomorrow
+- Page title: Solar powered products
 
-## Product range
+## Services from the supplied flyer
 
-- Solar panels
-- Solar inverters
-- Solar charge controllers
-- Dry cell batteries
-- Tubular batteries
-- Lithium ion batteries
+- Solar installation
+- Solar floor light
+- Solar street light
+- Solar pump
+- CCTV camera installation
 
-## Offer
+## Contact details from the supplied flyer
 
-Order from Seppi Solar Solutions today and get a free gift.
+- Address: New Stadium Road, Uyo, Akwa Ibom State
+- Phone: 08051796445
 
-## Location
+## Website images
 
-G32 Alaba Arago Junction, Alaba International, Ojo, Lagos
-
-No contact email has been supplied for this brand.
-
-## Images
-
-- The supplied Seppi Solar Solutions image is used in the header, hero, and site metadata.
-- A solar inverter and battery installation photo is used in the About section.
+- The cropped Oceanic Solar Energy logo is used in the header, footer, and page metadata.
+- The existing product, About, and contact images are retained.
+- The rooftop solar panel photo is used as the hero image.
